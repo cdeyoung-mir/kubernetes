@@ -162,3 +162,6 @@ func main(cmd *cobra.Command, args []string) {
 
 	select {}
 }
+func (s *HealthChecker) List(ctx context.Context, request *grpc_health_v1.HealthListRequest) (*grpc_health_v1.HealthListResponse, error) {
+	return nil, status.Error(codes.Unimplemented, "unimplemented")
+}
