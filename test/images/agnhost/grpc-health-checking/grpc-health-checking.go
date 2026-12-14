@@ -93,6 +93,10 @@ func (s *HealthChecker) Watch(req *grpc_health_v1.HealthCheckRequest, server grp
 	return status.Error(codes.Unimplemented, "unimplemented")
 }
 
+func (s *HealthChecker) List(ctx context.Context, request *grpc_health_v1.HealthListRequest) (*grpc_health_v1.HealthListResponse, error) {
+	return nil, status.Error(codes.Unimplemented, "unimplemented")
+}
+
 func NewHealthChecker(started time.Time) *HealthChecker {
 	return &HealthChecker{
 		started: started,
